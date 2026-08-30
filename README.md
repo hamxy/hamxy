@@ -1,4 +1,4 @@
-# Hi, I'm Damian 👋
+# Hi, I'm Damian 👋🏻
 
 ### Junior Backend Developer
 
@@ -6,7 +6,7 @@ Currently busy writing code professionally and learning how real-world software 
 
 My side projects have slowed down a little because I'm currently working on the most ambitious project I've ever started:
 
-## 👶 Current Project: Baby
+## 👶🏻 Current Project: Baby
 
 ```yaml
 project:
